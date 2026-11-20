@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.disasteraware.com/news-event/november-2026-tornadoes-oklahoma-louisiana-southern-brazil-hail</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DisasterAWARE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-20T02:00:00.000Z</news:publication_date>
+      <news:title>Same Week, Two Hemispheres: Six Weak US Tornadoes With Little Warning, Five Brazilian Tornadoes Under Day-Ahead Red Alerts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.disasteraware.com/news-event/toccoa-ocoee-river-record-flood-november-2026-georgia-tennessee</loc>
     <news:news>
       <news:publication>
@@ -54,215 +65,6 @@
       </news:publication>
       <news:publication_date>2026-10-23T21:00:00.000Z</news:publication_date>
       <news:title>Ask What Is Happening Right Now: DisasterAWARE's Live Hazards MCP Server</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/historical-hazards-mcp-server</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-19T22:00:00.000Z</news:publication_date>
-      <news:title>Ask Decades of Hazard History in Plain Language: DisasterAWARE's Historical Hazards MCP Server</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/historical-hazard-data-enhancements</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-19T22:00:00.000Z</news:publication_date>
-      <news:title>What's Inside DisasterAWARE's Enhanced Historical Hazard Data, Hazard by Hazard</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/largest-wildfires-us-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T20:26:00.000Z</news:publication_date>
-      <news:title>Largest Wildfires in US History by Acres — and the Biggest in Every Western State (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/worst-tornadoes-us-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T19:39:00.000Z</news:publication_date>
-      <news:title>The Worst Tornadoes in US History: Deadliest, Widest, Longest-Tracked (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/deadliest-heat-waves-us-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T19:39:00.000Z</news:publication_date>
-      <news:title>Deadliest Heat Waves in US History, Including the 2021 Pacific Northwest Heat Dome</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/worst-hurricanes-florida-texas-louisiana-north-carolina</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Worst Hurricanes to Hit Florida, Texas, Louisiana and North Carolina</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/biggest-snowstorms-nyc-boston-chicago-buffalo-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Biggest Snowstorms in NYC, Boston, Chicago and Buffalo History: The Top 10 in Each City (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/worst-winter-storms-us-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Worst Winter Storms in US History: Blizzards, Ice Storms and Deep Freezes Ranked</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/worst-us-floods-last-20-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>The Worst US Floods of the Last 20 Years, Ranked and Mapped</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/worst-derechos-us-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Worst Derechos in US History: 2020 Iowa, 2012 Mid-Atlantic and More (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/tornadoes-that-should-have-been-ef5</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Tornadoes That Should Have Been Rated EF5: El Reno, Greenfield, Rolling Fork and the Rating Debate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/strongest-tropical-cyclones-ever-recorded</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>The Strongest Tropical Cyclones Ever Recorded: Hurricanes, Typhoons and Cyclones Ranked (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/largest-tornado-outbreaks-us-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Largest Tornado Outbreaks in US History: 1974, 2011 and March 2026 Compared (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/worst-hail-storms-us-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Worst Hail Storms in US History: The Costliest, Ranked and Mapped</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/largest-hailstones-ever-recorded</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Largest Hailstones Ever Recorded: The US Record and Every State's Biggest Hail</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/biggest-earthquakes-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Biggest Earthquakes of 2026 So Far: The Largest, the Deadliest and the US List (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/largest-earthquakes-us-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Largest Earthquakes in US History — and the Biggest in Every State (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/deadliest-earthquakes-21st-century</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>The Deadliest Earthquakes of the 21st Century: Every Quake That Killed 1,000 or More (Mapped)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/category-5-hurricanes-us-landfall</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-13T12:00:00.000Z</news:publication_date>
-      <news:title>Strongest Hurricanes to Hit the US: Every Category 5 Landfall (Mapped)</news:title>
     </news:news>
   </url>
 </urlset>
