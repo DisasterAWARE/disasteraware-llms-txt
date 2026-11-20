@@ -111,6 +111,7 @@ Each section below has its own index and a full-text file generated from the pub
 
 Editorial briefs synthesizing the prior week's confirmed hazard events from the DisasterAWARE operational data feed. Each brief includes an embedded live hazard map and full source attribution (USGS NEIC, PTWC, NASA FIRMS, etc.).
 
+- [Same Week, Two Hemispheres: Six Weak US Tornadoes With Little Warning, Five Brazilian Tornadoes Under Day-Ahead Red Alerts](https://www.disasteraware.com/news-event/november-2026-tornadoes-oklahoma-louisiana-southern-brazil-hail) (2026-11-19)
 - [A 1,000-Year Flood on a River That Had Passed 10 Feet Only Once: the Toccoa and Ocoee Record of November 5, 2026](https://www.disasteraware.com/news-event/toccoa-ocoee-river-record-flood-november-2026-georgia-tennessee) (2026-11-09)
 - [The Southwest's October Flood: Three Deaths in New Mexico, a Santa Fe Tornado and 416 US Flash Flood Warnings in One Month](https://www.disasteraware.com/news-event/southwest-october-2026-floods-tornadoes-new-mexico-arizona) (2026-11-03)
 - [The September 2026 Nor'easter, Warned vs. Measured: Highest Water Since Sandy at Kiptopeke and Ocean City Inlet](https://www.disasteraware.com/news-event/september-2026-noreaster-highest-water-since-sandy) (2026-09-30)
