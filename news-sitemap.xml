@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.disasteraware.com/news-event/automated-site-supplier-screening-hazard-footprint</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DisasterAWARE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:00:00.000Z</news:publication_date>
+      <news:title>Inside the Footprint, Not Near the Point: Automated Site and Supplier Screening</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.disasteraware.com/news-event/southern-california-storm-december-2026-flooding-calleguas-creek-palm-springs</loc>
     <news:news>
       <news:publication>
@@ -32,17 +43,6 @@
       </news:publication>
       <news:publication_date>2026-11-09T18:31:00.000Z</news:publication_date>
       <news:title>A 1,000-Year Flood on a River That Had Passed 10 Feet Only Once: the Toccoa and Ocoee Record of November 5, 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.disasteraware.com/news-event/southwest-october-2026-floods-tornadoes-new-mexico-arizona</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DisasterAWARE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-03T20:00:00.000Z</news:publication_date>
-      <news:title>The Southwest's October Flood: Three Deaths in New Mexico, a Santa Fe Tornado and 416 US Flash Flood Warnings in One Month</news:title>
     </news:news>
   </url>
 </urlset>
